@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>თბილისი გრანდ ჰოტელი — დაჯავშნის სააგენტო</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600;700&family=Noto+Sans+Georgian:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">
+    <span class="logo-mark">&#9698;</span>
+    <span class="logo-text">თბილისი გრანდ ჰოტელი</span>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="#rooms">ოთახები</a></li>
+      <li><a href="#booking">დაჯავშნა</a></li>
+      <li><a href="#status">სტატუსი</a></li>
+      <li><a href="#footer-contact">კონტაქტი</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="hero">
+    <h1>თბილისი გრანდ ჰოტელი</h1>
+    <p class="hero-sub">აირჩიეთ ოთახი და დაჯავშნეთ ონლაინ.</p>
+    <a href="#rooms" class="cta-button">ოთახების ნახვა</a>
+  </section>
+
+  <section id="rooms" class="rooms-section">
+    <h2>ოთახები</h2>
+
+    <div class="room-grid">
+
+      <article class="room-card" data-room="101" data-price="80" data-type="Single">
+        <div class="room-card-body">
+          <div class="room-card-top">
+            <h3>ოთახი #101</h3>
+            <span class="status-badge available">თავისუფალია</span>
+          </div>
+          <p class="room-type">Single</p>
+          <p class="room-meta">1 სტუმარამდე</p>
+          <p class="room-price">80 ლარი <span>/ღამე</span></p>
+          <button type="button" class="select-room">არჩევა</button>
+        </div>
+      </article>
+
+      <article class="room-card" data-room="102" data-price="85" data-type="Single">
+        <div class="room-card-body">
+          <div class="room-card-top">
+            <h3>ოთახი #102</h3>
+            <span class="status-badge available">თავისუფალია</span>
+          </div>
+          <p class="room-type">Single</p>
+          <p class="room-meta">1 სტუმარამდე</p>
+          <p class="room-price">85 ლარი <span>/ღამე</span></p>
+          <button type="button" class="select-room">არჩევა</button>
+        </div>
+      </article>
+
+      <article class="room-card" data-room="201" data-price="130" data-type="Double">
+        <div class="room-card-body">
+          <div class="room-card-top">
+            <h3>ოთახი #201</h3>
+            <span class="status-badge available">თავისუფალია</span>
+          </div>
+          <p class="room-type">Double</p>
+          <p class="room-meta">2 სტუმარამდე</p>
+          <p class="room-price">130 ლარი <span>/ღამე</span></p>
+          <button type="button" class="select-room">არჩევა</button>
+        </div>
+      </article>
+
+      <article class="room-card" data-room="202" data-price="140" data-type="Double">
+        <div class="room-card-body">
+          <div class="room-card-top">
+            <h3>ოთახი #202</h3>
+            <span class="status-badge available">თავისუფალია</span>
+          </div>
+          <p class="room-type">Double</p>
+          <p class="room-meta">2 სტუმარამდე</p>
+          <p class="room-price">140 ლარი <span>/ღამე</span></p>
+          <button type="button" class="select-room">არჩევა</button>
+        </div>
+      </article>
+
+      <article class="room-card" data-room="301" data-price="250" data-type="Suite">
+        <div class="room-card-body">
+          <div class="room-card-top">
+            <h3>ოთახი #301</h3>
+            <span class="status-badge available">თავისუფალია</span>
+          </div>
+          <p class="room-type">Suite</p>
+          <p class="room-meta">4 სტუმარამდე</p>
+          <p class="room-price">250 ლარი <span>/ღამე</span></p>
+          <button type="button" class="select-room">არჩევა</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="booking" class="booking-section">
+    <h2>დაჯავშნა</h2>
+
+    <form id="booking-form">
+      <div class="form-row">
+        <label for="customer-name">სახელი</label>
+        <input type="text" id="customer-name" name="customer-name" placeholder="თქვენი სახელი" required>
+      </div>
+
+      <div class="form-row">
+        <label for="customer-budget">ბიუჯეტი (ლარი)</label>
+        <input type="number" id="customer-budget" name="customer-budget" min="0" placeholder="მაგ. 500" required>
+      </div>
+
+      <div class="form-row">
+        <label for="selected-room">არჩეული ოთახი</label>
+        <input type="text" id="selected-room" name="selected-room" placeholder="აირჩიეთ ოთახი ზემოთ" readonly>
+      </div>
+
+      <div class="form-row">
+        <label for="nights">ღამეების რაოდენობა</label>
+        <input type="number" id="nights" name="nights" min="1" value="1" required>
+      </div>
+
+      <p class="estimate">სავარაუდო ჯამი: <span id="estimate-value">—</span></p>
+
+      <button type="submit" id="confirm-booking" class="cta-button">დაჯავშნის დადასტურება</button>
+    </form>
+  </section>
+
+  <section id="status" class="status-section">
+    <h2>დაჯავშნის სტატუსი</h2>
+    <p id="status-message" class="status-message">
+      აირჩიეთ ოთახი და შეავსეთ ფორმა, სტატუსი აქ გამოჩნდება.
+    </p>
+  </section>
+
+</main>
+
+<footer id="footer-contact">
+  <p>თბილისი გრანდ ჰოტელი</p>
+  <p>&copy; 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
